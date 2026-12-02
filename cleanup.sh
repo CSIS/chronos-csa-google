@@ -8,7 +8,7 @@ ROLE_ID_PREFIX="csis_collector_role_"
 SA_ACCOUNT_ID="csis-csa-collector"
 PROJECT_NAME="CSIS-CSA-Resources"
 ROLE_TITLE="CSIS Collector role"
-DEPLOY_KEY_ID="170637f07a31b92389eeadeaaf0267ffc326fe62"
+DEPLOY_KEY_ID="5df7923c95801983206456b245442ca60afc10b1"
 DEPLOY_CONFIG_FILE=".deploy_config"
 
 if [ -f "$DEPLOY_CONFIG_FILE" ]; then
